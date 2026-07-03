@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Recipe | FavRecipe</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body id="page-upload">
+  <header class="app-shell">
+    <nav class="topbar container">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/FavRecipe.png" alt="FavRecipe logo" />
+        <span>FavRecipe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Explore</a>
+        <a href="upload.html">Upload</a>
+        <a href="dashboard.html#saved" class="nav-button">Saved</a>
+        <a href="dashboard.html" class="profile-link">Profile</a>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container upload-shell">
+    <section class="upload-panel card-glow">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">New recipe</span>
+          <h2>Publish your delicious creation</h2>
+        </div>
+      </div>
+      <form id="recipeForm" class="recipe-form">
+        <label>Recipe title</label>
+        <input type="text" id="recipeTitle" placeholder="Savory mushroom risotto" required />
+
+        <label>Category / Tags</label>
+        <input type="text" id="recipeCategory" placeholder="Vegan, dinner, quick" required />
+
+        <label>Cooking time</label>
+        <input type="text" id="recipeTime" placeholder="30 min" required />
+
+        <label>Ingredients</label>
+        <textarea id="recipeIngredients" placeholder="List ingredients separated by commas" rows="4" required></textarea>
+
+        <label>Step-by-step instructions</label>
+        <textarea id="recipeInstructions" placeholder="Write your cooking directions" rows="6" required></textarea>
+
+        <button type="submit" class="button solid">Publish recipe</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/recipes.js"></script>
+</body>
+</html>

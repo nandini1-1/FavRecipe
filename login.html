@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | FavRecipe</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body class="auth-page" id="page-login">
+  <div class="auth-shell">
+    <div class="auth-panel card-glow">
+      <div class="auth-brand">
+        <h1>Welcome back</h1>
+        <p>Sign in to keep cooking, sharing, and saving your favorite recipes.</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label>Email</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" required />
+        <label>Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter password" required minlength="6" />
+        <button type="submit" class="button solid">Login</button>
+      </form>
+      <div class="auth-actions">
+        <a href="forgot.html">Forgot password?</a>
+        <p>New to FavRecipe? <a href="signup.html">Create account</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>

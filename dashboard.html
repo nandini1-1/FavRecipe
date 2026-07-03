@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | FavRecipe</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body id="page-dashboard">
+  <header class="app-shell">
+    <nav class="topbar container">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/FavRecipe.png" alt="FavRecipe logo" />
+        <span>FavRecipe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Explore</a>
+        <a href="upload.html">Upload</a>
+        <a href="dashboard.html#saved" class="nav-button">Saved</a>
+        <a href="dashboard.html" class="profile-link">Profile</a>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container dashboard-shell">
+    <section class="dashboard-hero card-glow">
+      <div>
+        <span class="eyebrow">Your kitchen</span>
+        <h1 id="userGreeting">Hello, chef</h1>
+        <p>Manage your recipes, bookmarks, and account information from one modern dashboard.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="upload.html" class="button solid">Upload new recipe</a>
+        <button id="logoutButton" class="button ghost" type="button">Logout</button>
+      </div>
+    </section>
+
+    <section class="dashboard-stats">
+      <div class="stat-card mini-card">
+        <h3 id="recipeCount">0</h3>
+        <p>Your recipes</p>
+      </div>
+      <div class="stat-card mini-card">
+        <h3 id="savedCount">0</h3>
+        <p>Saved recipes</p>
+      </div>
+      <div class="stat-card mini-card">
+        <h3 id="likesReceived">0</h3>
+        <p>Total likes</p>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">My recipes</span>
+          <h2>Your latest uploads</h2>
+        </div>
+      </div>
+      <div class="recipe-grid" id="userRecipesGrid"></div>
+    </section>
+
+    <section class="profile-section">
+      <div id="saved"></div>
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Saved board</span>
+          <h2>Recipes you bookmarked</h2>
+        </div>
+      </div>
+      <div class="recipe-grid" id="savedRecipesGrid"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/recipes.js"></script>
+</body>
+</html>

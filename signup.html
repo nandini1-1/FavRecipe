@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | FavRecipe</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body class="auth-page" id="page-signup">
+  <div class="auth-shell">
+    <div class="auth-panel card-glow">
+      <div class="auth-brand">
+        <h1>Create your account</h1>
+        <p>Join FavRecipe and start sharing your signature dishes.</p>
+      </div>
+      <form id="signupForm" class="auth-form">
+        <label>Full Name</label>
+        <input type="text" id="signupName" placeholder="Your full name" required />
+        <label>Email</label>
+        <input type="email" id="signupEmail" placeholder="you@example.com" required />
+        <label>Password</label>
+        <input type="password" id="signupPassword" placeholder="Create password" required minlength="6" />
+        <button type="submit" class="button solid">Sign Up</button>
+      </form>
+      <div class="auth-actions">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>

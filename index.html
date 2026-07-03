@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FavRecipe | Share Your Flavor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body id="page-home">
+  <header class="app-shell">
+    <nav class="topbar container">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/FavRecipe.png" alt="FavRecipe logo" />
+        <span>FavRecipe</span>
+      </a>
+      <div class="nav-search">
+        <input id="searchInput" type="search" placeholder="Search recipes..." aria-label="Search recipes" />
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Explore</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html" class="nav-button">Sign Up</a>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu">Menu</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-shell container">
+      <div class="section-heading compact">
+        <div>
+          <span class="eyebrow" id="homeEyebrow">Fresh picks</span>
+          <h1 id="homeTitle">Discover real recipes shared by the community</h1>
+          <p id="homeSubtitle">Search by title, ingredients, or category and browse a cleaner, more modern feed.</p>
+        </div>
+        <a href="upload.html" class="button solid">Upload Recipe</a>
+      </div>
+
+      <div class="category-chip-row" id="categoryRow">
+        <button class="chip" data-category="All">All</button>
+        <button class="chip" data-category="Breakfast">Breakfast</button>
+        <button class="chip" data-category="Lunch">Lunch</button>
+        <button class="chip" data-category="Dinner">Dinner</button>
+        <button class="chip" data-category="Dessert">Dessert</button>
+        <button class="chip" data-category="Vegan">Vegan</button>
+         <button class="chip" data-category="Snacks">Snacks</button>
+         <button class="chip" data-category="Quick">Quick</button>
+      </div>
+
+      <section class="featured-section" id="featured">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" id="resultsEyebrow">Community recipes</span>
+            <h2 id="resultsTitle">Trending dishes made by real cooks</h2>
+          </div>
+        </div>
+        <div class="recipe-grid" id="recipeGrid"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Post Your Own Recipes </p>
+    <div class="footer-links">
+      <a href="signup.html">Sign Up</a>
+      <a href="login.html">Sign In</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/recipes.js"></script>
+</body>
+</html>
